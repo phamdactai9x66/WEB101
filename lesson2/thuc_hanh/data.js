@@ -136,8 +136,8 @@ const orders = [
     id: "o002",
     customerId: "c003",
     productId: "p001",
-    quantity: 2,
-    totalPrice: 14000000,
+    quantity: 3,
+    totalPrice: 21000000,
   },
   {
     id: "o003",
