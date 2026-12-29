@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "US001",
+      "userName": "MindX"
+    },
+    {
+      "id": "US002",
+      "useName": "Nobi Nobita"
+    },
+    {
+      "userName": "tai.pham",
+      "email": "tai.pham@mindx.com.au",
+      "passWord": "123456",
+      "id": "m1MPr7_5AKI"
+    }
+  ],
+  "posts": [
+    {
+      "id": "PS001",
+      "content": "Nội dung học về JSON Server!",
+      "authorId": "US001"
+    }
+  ],
+  "comments": [
+    {
+      "id": "CMT001",
+      "postId": "PS001",
+      "content": "Bài học này rất ý nghĩa! Cảm ơn MindX!",
+      "authorId": "US002"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
